@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-cyber-black text-gray-200 font-mono;
+}
+
+.card {
+  @apply bg-cyber-gray p-6 rounded-lg border border-gray-700 shadow-lg backdrop-blur-sm bg-opacity-90;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-cyber-black;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-700 rounded;
+}

@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.spec
+
+# Node.js / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Build Artifacts (Don't upload the .exe source builds)
+build/
+dist/
+
+# Logs and DB
+wolfshield.db
+*.log
